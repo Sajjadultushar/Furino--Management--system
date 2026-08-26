@@ -1,0 +1,116 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+:root{
+    --textColor:black;
+    --buttonAndFocusingColor:#B88E2F;
+}
+/* nav bar  parant */
+nav{
+    width:100vw;
+    background-color: white;
+    position:sticky;
+    top:0px;
+    
+}
+/* parent div */
+#navbar{
+    display: flex;
+    margin:0.5% 0.5%;
+    justify-content: space-between;
+}
+/* ul parent */
+.linkparant{
+    display: flex;
+    list-style: none;
+    gap:50px;
+    margin:10px 0px 0px 0px;
+}
+/* links */
+.linkparant li a{
+    text-decoration: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 18px;
+    color:var(--textColor);
+}
+/* logo design */
+#logo{
+    font-size: 40px;
+    font-weight: bold;
+    font-family: fantasy;
+    text-shadow: 1px 1px  8px black;
+}
+/* logo icon */
+#logoicon{
+    font-size: 28px;
+    margin:0px 8px 0px 0px;
+    color:var(--buttonAndFocusingColor);
+    text-shadow: none;
+}
+/* icon design */
+/* icon parent */
+.icon{
+    margin: 10px 0px 0px 0px;
+}
+/* icon */
+.icon i{
+    font-size: 20px;
+    margin:0px 30px 0px 0px;
+    color: var(--textColor);
+}
+/* body image design */
+img{
+    width: 100vw;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+    background-size: cover;
+}
+/* body div design */
+/* image parent */
+.imagecontainer{
+    position: relative;
+    
+}
+.bodydiv{
+    position:absolute;
+    top:300px;
+    left:800px;
+    background-color: #FFF3E3;
+    width:600px;
+}
+/* body div design */
+.newarr{
+    font-size:20px;
+    text-transform: capitalize;
+    margin: 5px 15px;
+}
+/* main text design */
+.maintext{
+    width:250px;
+    margin: 10px 15px;
+}
+.maintext p{
+    font-size: 40px;
+    color: var(--buttonAndFocusingColor);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    line-height: 1.5;
+}
+/* subtext */
+.subtext{
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px 15px;
+}
+/* button */
+.firstbutton{
+    padding: 3% 5%;
+    background-color: var(--buttonAndFocusingColor);
+    color:white;
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 10px;
+    margin: 10px 15px;
+}
