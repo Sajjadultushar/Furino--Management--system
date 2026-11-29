@@ -356,7 +356,7 @@ img{
     font-family: sans-serif;
     font-size: 15px;
     position: relative;
-    transition:0.7s;
+    transition:0.5s;
 }
 .showmorebutton::after{
     content:"";
@@ -392,4 +392,117 @@ img{
     background-color:#FA8F67;
  }
  /* Our product extra part show more button hover part end */
+/* ...... */
+/* 50+ beautiful rooms insparition  start*/
+.FiftyPlusRoomParent{
+    width:100%;
+    margin:20px 0px;
+    background-color: #f7f2ed;
+    display:flex;
+    justify-content: space-between;
+}
+/* right part of 50+RoomParent start */
+/* right part parent */
+.FiftyPlusRoomParent .rightPart{
+    width:25%;
+    height:500px;
+    margin:0px 0px 0px 100px;
+}
+/* right part parent end */
+/* ... */
+/* right part text part start */
+.rightPart .textOfRightPart{
+    font-size: 40px;
+    margin:170px 0px 0px 0px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-right:1px solid black;
+}
+.rightPart .subtextofRightPart{
+    font-size: 18px;
+    margin:10px 0px;
+    font-family:fantasy;
+}
+/* right part button */
+.rightPart .rightpartbutton{
+    padding:20px 40px;
+    margin:30px 0px 0px 200px;
+    background-color: var(--buttonAndFocusingColor);
+    color:white;
+    border-radius:15px;
+    font-size: 15px;
+    transition:0.5s;
+}
+/* hover */
+.rightPart .rightpartbutton:hover{
+    cursor:pointer;
+    color:var(--buttonAndFocusingColor);
+    background-color: white;
+    border:1px solid var(--buttonAndFocusingColor);
+    transition:0.5s;
+}
+/* right part button end */
+/* right part text part end */
+/* right part of 50+RoomParent end */
+/* ... */
+/* left part of 50+rooms insparition start */
+/* grid parent */
+.FiftyPlusRoomParent .gridpicParent{
+    width:60%;
+    height:500px;
+    margin:0px 30px 0px 0px;
+    display: grid;
+    grid-template-columns:repeat(5,1fr);
+    grid-template-rows: repeat(4,1fr);
+    gap:20px;
+}
+/* grid parent end */
+/* inside box design start */
+
+/* grid design start */
+#Picture1{
+    grid-column:span 2;
+    grid-row:span 4;
+    background-image: url(picture/beautiful\ room\ grid\ pic\ 2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+#Picture2{
+grid-row:span 2;
+grid-column:span 3;
+background-image: url(picture/beautiful\ room\ grid\ pic\ 4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+#Picture3{
+   grid-row:span 2;
+grid-column:span 2; 
+background-image: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+#Picture4{
+   grid-row:span 1;
+grid-column:span 1;
+background-image: url(picture/beautiful\ room\ grid\ pic\ 6.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+#Picture5{
+       grid-row:span 1;
+grid-column:span 1;
+background-image: url(picture/beautiful\ room\ grid\ pic\ 3.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+/* grid design end */
+/* inside box design end */
+/* ... */
+/* left part of 50+rooms insparition end */
+/* 50+ beautiful rooms insparition  start end*/
+/* ... */
  
