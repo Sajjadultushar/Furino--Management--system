@@ -356,7 +356,7 @@ img{
     font-family: sans-serif;
     font-size: 15px;
     position: relative;
-    transition:0.5s;
+    transition:0.3s;
 }
 .showmorebutton::after{
     content:"";
@@ -381,7 +381,7 @@ img{
  /* Our product extra part show more button hover part */
  .showmorebutton:hover{
     font-size: 17px;
-    transition:0.7s;
+    transition:0.3s;
     cursor:pointer;
     font-weight: bolder;
  }
@@ -505,4 +505,6 @@ background-image: url(picture/beautiful\ room\ grid\ pic\ 3.jpg);
 /* left part of 50+rooms insparition end */
 /* 50+ beautiful rooms insparition  start end*/
 /* ... */
+/* share your setup with funiro design start */
+/* share your setup with funiro design end */
  
