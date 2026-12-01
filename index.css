@@ -1,3 +1,8 @@
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 *{
     margin: 0px;
     padding: 0px;
@@ -131,7 +136,7 @@ img{
 }
 /* picture div start */
 .picparent{
-    width:70%;
+    width:70vw;
     display:flex;
     justify-content:space-evenly;
     margin:auto;
@@ -184,7 +189,7 @@ img{
 /* our product pic part start */
 /* our product parentdiv */
  .parentdivofourproducts{
-    width:80%;
+    width:80vw;
     height: max-content;
     margin:auto;
    display: grid;
@@ -395,7 +400,7 @@ img{
 /* ...... */
 /* 50+ beautiful rooms insparition  start*/
 .FiftyPlusRoomParent{
-    width:100%;
+    width:100vw;
     margin:20px 0px;
     background-color: #f7f2ed;
     display:flex;
@@ -404,7 +409,7 @@ img{
 /* right part of 50+RoomParent start */
 /* right part parent */
 .FiftyPlusRoomParent .rightPart{
-    width:25%;
+    width:25vw;
     height:500px;
     margin:0px 0px 0px 100px;
 }
@@ -447,7 +452,7 @@ img{
 /* left part of 50+rooms insparition start */
 /* grid parent */
 .FiftyPlusRoomParent .gridpicParent{
-    width:60%;
+    width:60vw;
     height:500px;
     margin:0px 30px 0px 0px;
     display: grid;
@@ -508,13 +513,13 @@ background-image: url(picture/beautiful\ room\ grid\ pic\ 3.jpg);
 /* share your setup with funiro design start */
 /* parent design start*/
 .shareYourStepParent{
-    width:100%;
+    width:100vw;
     height:max-content;
-    margin:100px 0px;
+    margin:170px 0px 0px 0px;
     display: grid;
     grid-template-columns: repeat(12,1fr);
     grid-template-rows:repeat(9,70px);
-    gap:25px;
+    gap:15px;
     
 }
 /* parent design end */
@@ -618,4 +623,38 @@ grid-column: 10/12;
 }
 /* box design end */
 /* share your setup with funiro design end */
+/* .... */
+/* footer part design start */
+/* footer part parent start */
+.footerpartparent{
+    width:100vw;
+    height: max-content;
+    margin:30px 0px;
+    border:1px solid red;
+
+}
+/* footer part parent end */
+/* two div part start */
+/* first part */
+.first-div-of-footer{
+width:100%;
+height:max-content;
+display: flex;
+border:1px solid black;
+}
+.leftpart-of-footer-part{
+    width:100%;
+height:max-content;
+border:1px solid yellow;
+}
+
+/* first div right part start */
+
+/* first div right part end */
+/* ... */
+/* first div left part start */
+
+/* first div left part end */
+/* two div part end */
+/* footer part design end */
  
