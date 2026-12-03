@@ -191,7 +191,7 @@ img{
     height: max-content;
     margin:auto;
    display: grid;
-  grid-template-columns: repeat(4, 1fr);  /* 4টা সমান column */
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
    
 
@@ -214,7 +214,7 @@ img{
 /* pic width end */
 /* first pic push start */
 #firstpartofpic1{
-    background: url(picture/our\ product\ pic\ 1.png);
+    background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -748,6 +748,7 @@ padding:30px;
 /* .... */
  /* home design end */
  /* ...... */
+ /* ....... */
  /* shop.html part design start */
  /* body image part start  */
 .shop-body-image{
@@ -862,7 +863,7 @@ padding:30px;
       .shop-form-part #Short{
 min-width:220px;
     padding: 10px;
-    border:3px solid black;
+    border:2px solid black;
     color:slategrey;
     border-radius: 10px;
    }
@@ -886,6 +887,67 @@ min-width:220px;
      border:3px solid var(--buttonAndFocusingColor);
 }
  /* filter from part  end */
+/* ... */
+/* pic OR menu part add of shop.html start */
+/* parent part  */
+.parentdivofourproducts-shop-html{
+    width:80%;
+    height: max-content;
+    margin: 100px auto;
+   display: grid;
+  grid-template-columns: repeat(4, 1fr);  
+  gap: 20px;
+}
+/* pic add 9-16  */
+#firstpartofpic9{
+    background: url(picture/beautiful\ room\ grid\ pic\ 1..png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic10{
+    background: url(picture/share\ your\ setup\ pic-5.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic11{
+    background: url(picture/beautiful\ room\ grid\ pic\ 4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic12{
+    background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic13{
+    background: url(picture/beautiful\ room\ grid\ pic\ 6.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic14{
+    background: url(picture/share\ your\ setup\ pic-8.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic15{
+    background: url(picture/share\ your\ setup\ pic-7.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic16{
+    background: url(picture/share\ your\ setup\ pic-10.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* pic OR menu part add of shop.html end */
 
 
  /* shop.html part design end */
