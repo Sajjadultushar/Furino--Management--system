@@ -1,3 +1,6 @@
+html{
+    scroll-behavior: smooth;
+}
 *{
     margin: 0px;
     padding: 0px;
@@ -843,21 +846,45 @@ padding:30px;
     display: inline-block;
    }   
    /* from input part  */
-   .shop-form-part .number{
-    width:38px;
+   .shop-form-part .form{
+    width:40px;
     padding: 10px;
     margin:0px 0px 10px 0px;
-    border: 2px solid var(--buttonAndFocusingColor);
-    border-radius: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
     color:slategrey;
    }
-   .shop-form-part #Short{
+   .shop-form-part .form:focus{
+    border: 3px solid var(--buttonAndFocusingColor);
+    border-radius: 10px;
+    outline: none;
+   }
+      .shop-form-part #Short{
+min-width:220px;
+    padding: 10px;
+    border:3px solid black;
+    color:slategrey;
+    border-radius: 10px;
+   }
+   .shop-form-part #Short:focus{
 min-width:220px;
     padding: 10px;
     border:2px solid var(--buttonAndFocusingColor);
     color:slategrey;
     border-radius: 20px;
    }
+   /* icon focus  */
+  #filter-icon:focus{
+    color:var(--buttonAndFocusingColor);
+  }
+   /* icon focus end  */
+   /* two way design  */
+.shop-filter-div:has(.form:focus) #filter-icon{
+    color: var(--buttonAndFocusingColor);
+}
+.shop-filter-div:has(#filter-icon:focus) .form{
+     border:3px solid var(--buttonAndFocusingColor);
+}
  /* filter from part  end */
 
 
