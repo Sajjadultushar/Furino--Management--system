@@ -869,7 +869,7 @@ min-width:220px;
    .shop-form-part #Short:focus{
 min-width:220px;
     padding: 10px;
-    border:2px solid var(--buttonAndFocusingColor);
+    border:3px solid var(--buttonAndFocusingColor);
     color:slategrey;
     border-radius: 20px;
    }
