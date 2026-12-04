@@ -1006,3 +1006,13 @@ min-width:220px;
 /* before footer part end  */
 /* ... */
  /* shop.html part design end */
+ /* ... */
+ /* ....  */
+ /* Contact.html part design start  */
+ /* logo design upper contact  */
+ #logoicons{
+    font-size: 40px;
+    color: var(--buttonAndFocusingColor);
+    z-index: 2;
+ }
+ /* Contact.html part design End */
