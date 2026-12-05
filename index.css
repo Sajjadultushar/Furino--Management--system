@@ -1040,4 +1040,25 @@ min-width:220px;
     margin:10px 0px;
  }
  /* first text get in touch end  */
+ /* ... */
+ /* form part div parent  */
+ .Contact-form-parent{
+    border:1px solid red;
+    width:100%;
+    height:800px;
+    display: flex;
+    justify-content: space-evenly;
+ }
+ /* text part start */
+ /* text part end */
+ /* ... */
+ /* from part start  */
+ .Contact-form-part{
+    width:40%;
+    border:1px solid red;
+    height:700px;
+ }
+ /* forn part end  */
+
  /* Contact.html part design End */
+ 
