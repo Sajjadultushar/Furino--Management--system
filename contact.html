@@ -53,38 +53,54 @@
       <!-- text part end " Get in touch with us" -->
        <!-- .... -->
         <!-- from part start  -->
+         <!-- from text left part start  -->
          <div class="Contact-form-parent">
           <div class="Contact-form-text">
             <div class="address">
-              <i class="fa-solid fa-location-dot" id="#contact-icon"></i>
               <!-- text part -->
               <div class="address-text">
-                <p class="p-address">Address</p>
+                <p class="p-address"><i class="fa-solid fa-location-dot" id="contact-icon"></i> &nbsp;Address</p>
                 <p class="sub-p-address">236 5th SE Avenue,Dhaka,Bangladesh</p>
               </div>
             </div>
-            <div class="phone">
-              <i class="fa-solid fa-phone" id="#contact-icon"></i>
+            <div class="address">
+            
               <!-- Text part -->
-              <div class="phone-text">
-                <p class="p-phone">Phone</p>
-                <p class="sub-p-mobile">Mobile:01977717601</p>
-                <p class="sub-p-hotline">Hotline:01577360963</p>
+              <div class="address-text" id="extra-add">
+                <p class="p-address"><i class="fa-solid fa-phone" id="contact-icon"></i> &nbsp;Phone</p>
+                <p class="sub-p-address">Mobile:01977717601</p>
+                <p class="sub-p-address">Hotline:01577360963</p>
               </div>
             </div>
-            <div class="Working-time">
-              <i class="fa-solid fa-business-time" id="#contact-icon"></i>
+            <div class="address">
+              
               <!-- text part -->
-              <div class="working-text">
-                <p class="p-working">Working Time</p>
-                <p class="sub-p-working">Monday-Friday:9.00-11.00</p>
-                <p class="sub-p-time">Saturday-Sunday:9.00-10.00</p>
+              <div class="address-text" id="extra-add">
+                <p class="p-address"><i class="fa-solid fa-business-time" id="contact-icon"></i>  &nbsp;Working Time</p>
+                <p class="sub-p-address">Monday-Friday:9.00-11.00</p>
+                <p class="sub-p-address">Saturday-Sunday:9.00-10.00</p>
               </div>
             </div>
           </div>
+          <!--  form text left  part end  -->
           <!-- form part -->
           <div class="Contact-form-part">
+          <form>
+            <div class="form-inside-div">
+            <label for="name">Your name</label>
+            <input  type="text" for="name" class="name" placeholder="Enter your name " required>
 
+              <label for="name">Email address</label>
+            <input  type="email" for="name" class="email" placeholder="abc@.com " required>
+
+              <label for="name">Subject</label>
+            <input  type="text" for="name" class="subject" placeholder="This is an optional ">
+
+            <label for="name" id="form-message">Message</label>
+           <textarea id="description" name="description" rows="8" cols="10" placeholder="Write down briefly"></textarea>
+           <button class="from-button">Done</button>
+            </div>
+          </form>
           </div>
          </div>
         <!-- from part end  -->

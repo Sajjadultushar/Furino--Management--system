@@ -1043,22 +1043,137 @@ min-width:220px;
  /* ... */
  /* form part div parent  */
  .Contact-form-parent{
-    border:1px solid red;
     width:100%;
     height:800px;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
  }
  /* text part start */
+ .Contact-form-text{
+    width:40%;
+    height:500px;
+    margin: 0px 0px 0px 200px;
+ }
+ /* individual part parents  */
+ .address{
+    display: flex;
+    height:max-content;
+    margin:40px 0px;
+ }
+ #contact-icon{
+    font-size: 40px;
+    color: #B88E2F;
+ }
+ /* text parent  */
+ .address-text{
+    margin:20px 0px 20px 10px;
+ }
+ /* title text  */
+ .p-address{
+    font-size: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:black;
+ }
+ /* sub text  */
+ .sub-p-address{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    opacity: 0.5;
+    margin:0px 0px 0px 50px;
+ }
  /* text part end */
  /* ... */
  /* from part start  */
  .Contact-form-part{
     width:40%;
-    border:1px solid red;
     height:700px;
+    margin: 0px 200px 0px 0px;
  }
- /* forn part end  */
+ .form-inside-div{
+    margin: 60px 50px;
+ }
+ /* title part  */
+.form-inside-div label{
+    display: block;
+    margin:80px 0px 10px 0px ;
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#description{
+min-width: 520px;
+height:120px;
+border:2px solid black;
+border-radius: 20px;
+padding:20px 20px;
+ font-size: 18px;
+}
+.name{
+    min-width: 420px;
+    padding: 20px;
+    border:2px solid black;
+    border-radius: 20px;
+     font-size: 18px;
+}
+.subject{
+min-width: 420px;
+ padding: 20px;
+ border:2px solid black;
+ border-radius: 20px;
+  font-size: 18px;
+}
+.email{
+min-width:420px;
+ padding: 20px;
+ border:2px solid black;
+ border-radius: 20px;
+ font-size: 18px;
+}
+/* placeholder design  */
+.email::placeholder{
+    font-size: 20px;
+    color:var(--buttonAndFocusingColor);
+}
+.subject::placeholder{
+     font-size: 20px;
+    color:var(--buttonAndFocusingColor);
+}
+.name::placeholder{
+     font-size: 20px;
+    color:var(--buttonAndFocusingColor);
+}
+textarea::placeholder{
+     font-size: 20px;
+    color:var(--buttonAndFocusingColor);
+}
+/* hover design  */
+#description:focus{
+    border:2px solid var(--buttonAndFocusingColor);
+    outline: none;
+}
+.email:focus{
+    border:2px solid var(--buttonAndFocusingColor);
+    outline: none;
+}
+.name:focus{
+    border:2px solid var(--buttonAndFocusingColor);
+    outline: none;
+}
+.subject:focus{
+    border:2px solid var(--buttonAndFocusingColor);
+    outline: none;
+}
+#description:focus::placeholder{
+    color: black;
+}
+.name:focus::placeholder{
+    color: black;
+}
+.email:focus::placeholder{
+    color: black;
+}
+.subject:focus::placeholder{
+    color: black;
+}
+ /* form part end  */
 
  /* Contact.html part design End */
  
