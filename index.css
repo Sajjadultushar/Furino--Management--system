@@ -1173,7 +1173,28 @@ textarea::placeholder{
 .subject:focus::placeholder{
     color: black;
 }
+/* button part start  */
+.from-button{
+    padding: 20px 60px ;
+    margin:50px 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    background-color: var(--buttonAndFocusingColor);
+    color: white;
+    border-radius: 30px;
+}
+/* hover effect of button  */
+.from-button:hover{
+    background-color: whitesmoke;
+    color:var(--buttonAndFocusingColor);
+    border: 3px solid var(--buttonAndFocusingColor);
+}
+/* button part end  */
  /* form part end  */
+ /* before footer contact part  */
+#contact-before-footer{
+    margin: 170px 0px 0px 0px ;
+}
 
  /* Contact.html part design End */
  
