@@ -1235,4 +1235,11 @@ textarea::placeholder{
     color:white;
 }
 /* shop page 2 design end  */
+/* shop 3 design start  */
+/* number 3 color focus  */
+#shop3color{
+    background-color: var(--buttonAndFocusingColor);
+    color: white;
+}
+/* shop 3 design end  */
  
