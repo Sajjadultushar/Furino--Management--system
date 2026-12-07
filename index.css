@@ -829,9 +829,9 @@ padding:30px;
 /* showing 1-16 part  */
 .shop-filtericons-part .showing{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 15px;
-    font-weight: 600;
-    margin:0px 30px;
+    font-size: 19px;
+    font-weight: bolder;
+    margin:-5px 30px;
 }
  /* filter part end */
  /* filter from part  start */
@@ -969,6 +969,11 @@ min-width:220px;
     background-color: #B88E2F;
     color:white;
     border:none;
+}
+/* number 1  focus  */
+#shop1color{
+    background-color: var(--buttonAndFocusingColor);
+    color: white;
 }
 /* 1 2 3 next part end  */
 /* ...  */
@@ -1197,4 +1202,37 @@ textarea::placeholder{
 }
 
  /* Contact.html part design End */
+/* ... */
+/* shop page 2 design start  */
+/* shop 2 page 2 design  */
+#firstpartofpic17{
+  background: url(picture/beautiful\ room\ grid\ pic\ 3.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic18{
+     background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic19{
+     background: url(picture/beautiful\ room\ grid\ pic\ 2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#firstpartofpic20{
+     background: url(picture/beautiful\ room\ grid\ pic\ 4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* number 2   focus design  */
+#shop2color{
+    background-color: var(--buttonAndFocusingColor);
+    color:white;
+}
+/* shop page 2 design end  */
  
