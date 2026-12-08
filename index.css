@@ -1289,5 +1289,66 @@ textarea::placeholder{
     font-weight: bold;
  }
 /* text opacity and design  end  */
+/* .... */
+/* product pic and description design start  */
+/* parent div start  */
+.product-picandDescription-parent{
+    width:100%;
+    height:1000px;
+    display: flex;
+    border:1px solid red;
+}
+/* parent div end  */
+/* ...  */
+/* left Or pic part start  */
+.product-picParent-OrLeftPart{
+    height:900px;
+    width:700px;
+    margin:70px 100px;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    grid-template-rows: repeat(4,150px);
+    gap:32px;
+}
+/* small pic start  */
+.small-pic{
+    width:120px;
+    height:120px;
+    grid-column: 1;
+    border-radius: 20px;
+    background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+/* big-pic start  */
+.big-pic{
+    grid-column: 2;
+    grid-row: 1/span 4;
+    border-radius: 30px;
+        background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+.big-pic:hover{
+    border: 2px solid aqua;
+}
+.small-pic:hover{
+    border: 2px solid aqua;
+}
+/* left Or pic part end  */
+/* ....  */
+/* Right Or description part start  */
+.product-description-OrRightPart{
+   height:700px;
+    width:50%;
+     margin:70px 0px;
+    border:1px solid yellow;
+}
+/* Right Or description part end  */
+/* product pic and description design end  */
 /* individual product 1 design  end  */
  
