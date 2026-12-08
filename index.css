@@ -1614,7 +1614,7 @@ background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
     height:120px;
     grid-column: 1;
     border-radius: 20px;
-    background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
+    background: url(picture/our\ product\ pic\ 3.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -1625,7 +1625,7 @@ background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
     grid-column: 2;
     grid-row: 1/span 4;
     border-radius: 30px;
-        background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
+     background: url(picture/our\ product\ pic\ 3.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -1638,3 +1638,126 @@ background: url(picture/beautiful\ room\ grid\ pic\ 5.jpg);
     border: 2px solid aqua;
 }
     /* individual product 2 design  end*/
+    /* ... */
+    /* individual product 3 design  start*/
+    .product3-picParent-OrLeftPart{
+    height:900px;
+    width:700px;
+    margin:70px 100px;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    grid-template-rows: repeat(4,100px);
+    gap:32px;
+}
+/* small pic start  */
+.small-pic3{
+    width:120px;
+    height:120px;
+    grid-column: 1;
+    border-radius: 20px;
+    background: url(picture/our\ product\ pic\ 1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+/* big-pic start  */
+.big-pic3{
+    grid-column: 2;
+    grid-row: 1/span 4;
+    border-radius: 30px;
+     background: url(picture/our\ product\ pic\ 1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+.big-pic3:hover{
+    border: 2px solid aqua;
+}
+.small-pic3:hover{
+    border: 2px solid aqua;
+}
+    /* individual product 3 design  end*/
+    /* ... */
+     /* individual product 4 design  start*/
+    .product4-picParent-OrLeftPart{
+    height:900px;
+    width:700px;
+    margin:70px 100px;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    grid-template-rows: repeat(4,100px);
+    gap:32px;
+}
+/* small pic start  */
+.small-pic4{
+    width:120px;
+    height:120px;
+    grid-column: 1;
+    border-radius: 20px;
+    background: url(picture/our\ product\ pic\ 4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+/* big-pic start  */
+.big-pic4{
+    grid-column: 2;
+    grid-row: 1/span 4;
+    border-radius: 30px;
+     background: url(picture/our\ product\ pic\ 4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+.big-pic4:hover{
+    border: 2px solid aqua;
+}
+.small-pic4:hover{
+    border: 2px solid aqua;
+}
+    /* individual product 4 design  end*/
+    /* ...*/
+         /* individual product 5 design  start*/
+    .product5-picParent-OrLeftPart{
+    height:900px;
+    width:700px;
+    margin:70px 100px;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    grid-template-rows: repeat(4,100px);
+    gap:32px;
+}
+/* small pic start  */
+.small-pic5{
+    width:120px;
+    height:120px;
+    grid-column: 1;
+    border-radius: 20px;
+    background: url(picture/our\ product\ pic\ 5.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+/* big-pic start  */
+.big-pic5{
+    grid-column: 2;
+    grid-row: 1/span 4;
+    border-radius: 30px;
+     background: url(picture/our\ product\ pic\ 5.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+.big-pic5:hover{
+    border: 2px solid aqua;
+}
+.small-pic5:hover{
+    border: 2px solid aqua;
+}
+    /* individual product 5 design  end*/
